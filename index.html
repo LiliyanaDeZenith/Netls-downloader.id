@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf9f5">
+<title>Netls · Downloader TikTok</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<a class="logo" href="#"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v18M3 12h18M6 6l12 12M18 6L6 18"/></svg>Netls</a>
+<button id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+</header>
+<main>
+<section class="hero">
+<p class="tag" data-en="Free · No login · No ads">Gratis · Tanpa login · Tanpa iklan</p>
+<h1 data-en="Save TikToks, <em>no hassle.</em>">Simpan TikTok, <em>tanpa ribet.</em></h1>
+<p class="sub" data-en="Paste a link, pick the quality, done. Videos, slides and songs go straight to your phone.">Tempel link, pilih kualitas, beres. Video, slide foto, sampai lagunya langsung masuk HP lo.</p>
+<div class="stats"><div><b data-n="100000">0</b><span data-en="downloads">unduhan</span></div><div><b data-n="24">0</b><span data-en="features">fitur</span></div><div><b data-n="3">0</b><span data-en="formats">format</span></div></div>
+</section>
+
+<section class="card fu" id="dl">
+<div class="inp" id="inw"><textarea id="url" rows="2" spellcheck="false" autocomplete="off"></textarea><button class="ghost" id="paste" data-en="Paste">Tempel</button></div>
+<div class="grp"><label data-en="Format">Format</label><div class="seg" data-k="fmt"></div></div>
+<div class="grp"><label data-en="Quality">Kualitas</label><div class="seg" data-k="q"></div></div>
+<div class="grp"><label>Watermark</label><div class="seg" data-k="wm"></div></div>
+<div class="grp"><label data-en="Save to">Simpan ke</label><div class="seg" data-k="dest"></div></div>
+<div class="opts" id="opts"></div>
+<button class="btn main" id="go"><span class="sp"></span><span data-en="Download Now">Download Sekarang</span></button>
+</section>
+<section id="res"></section>
+<section id="queue"></section>
+
+<section id="fitur" class="fu"><h2 data-en="Everything inside">Isinya lengkap</h2><div class="grid" id="feat"></div></section>
+<section id="cara" class="fu"><h2 data-en="How to use">Cara pakai</h2>
+<ol class="steps">
+<li data-en="Open TikTok, tap Share, then Copy link.">Buka TikTok, tap Bagikan, terus Salin tautan.</li>
+<li data-en="Come back to Netls. The link usually pastes itself, just set the format and quality.">Balik ke Netls. Link biasanya udah kepaste sendiri, tinggal atur format dan kualitas.</li>
+<li data-en="Hit Download Now, check the preview, then save.">Tekan Download Sekarang, cek preview-nya, terus simpan.</li>
+</ol></section>
+<section id="riwayat" class="fu"><h2 data-en="Download history">Riwayat download</h2><div id="hist"></div></section>
+<section id="tentang" class="fu"><h2 data-en="About Netls">Tentang Netls</h2>
+<p class="mute" data-en="Netls started from being tired of downloaders full of pop-ups that force you to log in. Here there is a link box, a few options and one button. Data comes through tikwm.com, and we never store your links or files.">Netls lahir dari rasa kesel sama downloader yang penuh pop-up dan maksa login. Di sini cuma ada kolom link, beberapa pilihan, dan satu tombol. Datanya diambil lewat tikwm.com, dan link atau file lo nggak kami simpan di mana-mana.</p></section>
+<section id="faq" class="fu"><h2>FAQ</h2>
+<details><summary data-en="Is it really free?">Beneran gratis?</summary><p data-en="Yes. No account, no daily limit, no ads.">Beneran. Nggak perlu akun, nggak ada batas harian, nggak ada iklan.</p></details>
+<details><summary data-en="Where do my files go?">Filenya masuk ke mana?</summary><p data-en="It depends on “Save to”. Default is your Downloads folder. Gallery opens the share sheet so you can save to Photos.">Tergantung pilihan “Simpan ke”. Defaultnya folder Download di HP lo. Kalau pilih Galeri, bakal muncul menu bagikan buat simpan ke galeri.</p></details>
+<details><summary data-en="The link failed?">Link-nya gagal diproses?</summary><p data-en="Make sure the video is public and the link is complete (vm. and vt. links work too). If it still fails, wait a minute and retry, the source server sometimes limits requests.">Pastiin videonya publik dan link-nya lengkap (link vm. dan vt. juga bisa). Kalau masih gagal, tunggu semenit terus coba lagi, soalnya server sumber kadang ngebatesin request.</p></details>
+</section>
+<section id="unduh" class="fu cta"><h2 data-en="Get Netls on your phone">Unduh Netls di HP lo</h2><p data-en="One tap and you land on the download page.">Satu tap, langsung diarahin ke halaman unduhannya.</p><a class="btn main pulse" href="https://liliyanadezenith.github.io/netlsouls/" target="_blank" rel="noopener">Unduh APK</a></section>
+</main>
+<footer>© Netls · Dibuat buat lo yang males ribet.</footer>
+
+<div id="ov"></div>
+<aside id="dr" aria-label="Menu">
+<div class="dh"><b>Menu</b><button id="x" aria-label="Tutup">✕</button></div>
+<nav class="dbody" id="dbody"></nav>
+<div class="bn"><img src="https://i.ibb.co/BHfWmwpM/36074db682723107b67318b7eff90724.jpg" alt="" onerror="this.style.display='none'"><div><p data-en="Get Netls now">Download Netls Sekarang</p><a class="btn sm shine pulse" href="https://liliyanadezenith.github.io/netlsouls/" target="_blank" rel="noopener" data-en="Free Download">Unduh Gratis</a></div></div>
+</aside>
+<div id="sheet"><div class="sh"><div class="shh"><b id="sht"></b><button id="shx" aria-label="Tutup">✕</button></div><div id="shb"></div></div></div>
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
